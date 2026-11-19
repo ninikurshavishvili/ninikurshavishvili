@@ -1,4 +1,4 @@
-# Hi, I'm Nini 👋
+# Hi, I'm Nini
 
 **iOS Developer · Swift 6 · SwiftUI · I design what I build**
 
