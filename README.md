@@ -34,7 +34,7 @@ An NFT explorer built on the OpenSea API, designed end to end by me in Figma ([c
 
 ## 🧰 Tech I work with
 
-**Languages:** Swift · Kotlin · Dart
+**Languages:** Swift · Dart
 **iOS:** SwiftUI · UIKit · Combine · async/await · Swift Concurrency · Observation · Core Location · Core Data / SwiftData
 **Architecture:** MVVM · Clean Architecture · Dependency Injection · Modular SPM packages
 **Quality:** XCTest · Swift Testing · GitHub Actions CI
